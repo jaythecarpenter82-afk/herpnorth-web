@@ -1,12 +1,12 @@
 {
     "name": "HerpNorth Market",
     "short_name": "HerpNorth Market",
-    "start_url": ".",
+    "start_url": "/",
     "display": "standalone",
-    "background_color": "#000000",
-    "theme_color": "#000000",
-    "description": "HerpNorth Market: Canadian reptile marketplace demo.",
-    "orientation": "portrait-primary",
+    "background_color": "#10201a",
+    "theme_color": "#10201a",
+    "description": "Buy and sell reptiles, amphibians, invertebrates, feeders and supplies across Canada.",
+        "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
         {
